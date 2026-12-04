@@ -387,6 +387,7 @@ Once registered you can define the dockerfile to use with `-f Dockerfile.aarch64
 
 ## Versions
 
+* **04.12.26:** - Changes for Selkies 2.3.0 and built in window manager.
 * **21.11.26:** - Rebase to Ubuntu dev on the Selkies desktop with Pelorus built into Selkies, served behind nginx, the webtop application set, and arm64 support.
 * **02.11.26:** - Drop sudo requirement, improve CPU only rendering performance when no GPU is present.
 * **19.07.26:** - Initial release.
