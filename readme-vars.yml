@@ -117,6 +117,7 @@ init_diagram: |
   "pelorus:latest" <- Base Images
 # changelog
 changelogs:
+  - {date: "04.12.26:", desc: "Changes for Selkies 2.3.0 and built in window manager."}
   - {date: "21.11.26:", desc: "Rebase to Ubuntu dev on the Selkies desktop with Pelorus built into Selkies, served behind nginx, the webtop application set, and arm64 support."}
   - {date: "02.11.26:", desc: "Drop sudo requirement, improve CPU only rendering performance when no GPU is present."}
   - {date: "19.07.26:", desc: "Initial release."}
